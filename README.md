@@ -1,44 +1,43 @@
 # MiniKeyboard
 
-Nastavi šest tipk in kolešček na mini tipkovnici **SIDE-KEYBOARD** neposredno prek USB. Aplikacija za Windows 11 prebere aktivni profil in po vsakem zapisu preveri, kaj je tipkovnica shranila.
+Configure six keys and a rotary dial on the **SIDE-KEYBOARD (USB 0816:246F)** directly from Windows 11. MiniKeyboard reads the active profile and checks each change by reading it back from the keypad.
 
-**[Prenesi MiniKeyboard.exe za Windows 11](https://github.com/anejsobann/MiniKeyboard/releases/latest/download/MiniKeyboard.exe)** · [Izdaje](https://github.com/anejsobann/MiniKeyboard/releases) · [Prijavi težavo](https://github.com/anejsobann/MiniKeyboard/issues)
+**[Download MiniKeyboard.exe](https://github.com/anejsobann/MiniKeyboard/releases/latest/download/MiniKeyboard.exe)** · [Release notes](https://github.com/anejsobann/MiniKeyboard/releases) · [Report an issue](https://github.com/anejsobann/MiniKeyboard/issues)
 
-Program zaženeš neposredno, brez namestitve. Arhivov Source code ne potrebuješ.
+Run the executable directly. No installer is required. The executable is unsigned. The automatic source archives contain documentation and screenshots only.
 
-![Razpored šestih tipk in koleščka z izbranim preklopom ASUS Aura](docs/overview.png)
+![MiniKeyboard with six programmable keys, a rotary dial, a microphone control and an English and Slovenian language switch](docs/overview.png)
 
-**Novo v [v1.1.0](https://github.com/anejsobann/MiniKeyboard/releases/tag/v1.1.0)** · Dvignjene tipke in osvetljen kolešček prikazujejo izbrani ukaz. V temnem meniju Dejanje ima vsaka možnost svojo ikono, kljukica pa označuje trenutno izbiro.
+## Get started
 
-## Prvi zagon
+1. Connect one supported keypad and close any other keypad configurators.
+2. Launch MiniKeyboard.exe. Choose **EN** for English or **SL** for Slovenian. The app remembers your choice on this PC.
+3. Check the connection indicator and profile number. Click a key, the dial press or either rotation direction.
+4. Choose an action. Try **Calculator** first, then click **Write to USB** and press the physical key.
 
-1. Priklopi eno tipkovnico z oznako USB **0816:246F**. Zapri druge konfiguratorje.
-2. Zaženi MiniKeyboard.exe. Ko se prikaže **USB povezan**, preveri številko profila.
-3. Klikni tipko, smer vrtenja ali pritisk koleščka. Za prvi preizkus izberi **Kalkulator**.
-4. Klikni **Zapiši na USB** in pritisni fizično tipko.
+**Test** runs the selected action immediately, including Lock Windows. **Restore key** uses the first local backup for that key and profile. After changing profiles on the device, click **Refresh USB**.
 
-**Preizkusi** takoj izvede izbrano dejanje, tudi zaklep Windows. **Povrni tipko** uporabi lokalno kopijo nastavitve pred prvim zapisom za to mesto v profilu. Po ročni menjavi profila klikni **Osveži USB**.
+## Mute your microphone
 
-## Kaj deluje po zaprtju aplikacije?
+Click the microphone button at the bottom right to mute or unmute the default Windows recording device. The button shows the state after each click. To use a physical key, select **Toggle mic** and click **Write to USB**. Keep the app running for this shortcut.
 
-| Dejanje | Kje se izvaja |
+![Action menu with Toggle mic highlighted and a single checkmark beside the selected Open website action](docs/website.png)
+
+The checkmark identifies the selected action. Moving the pointer highlights a row without changing the selection. Both images show a sample profile.
+
+## Which actions need the app?
+
+| Action | Runs on |
 | --- | --- |
-| Tipka, bližnjica, glasnost, predvajanje in menjava skladbe | Na tipkovnici |
-| Odpiranje programa ali spletne strani, kalkulator, beležnica | V aplikaciji |
-| Utišanje mikrofona, izklop zaslonov, zaklep Windows | V aplikaciji |
-| Preklop osvetlitve ASUS Aura | V aplikaciji z ASUS Aura SDK |
+| Keyboard shortcuts, playback, volume and track controls | Keypad |
+| Programs, websites, Calculator and Notepad | MiniKeyboard |
+| Microphone, display power and Windows lock | MiniKeyboard |
+| Lighting on compatible ASUS Aura devices | MiniKeyboard with ASUS Aura SDK |
 
-Za dejanja v Windows pusti aplikacijo odprto ali jo minimiraj ob uro. Po želji vključi **Zaženi ob prijavi v Windows**. Aplikacija uporablja globalne bližnjice Ctrl + Alt + Shift + 1 do 9. Ista kombinacija na glavni tipkovnici sproži isto dejanje. Klicaj označuje zasedeno bližnjico.
+For Windows actions, leave MiniKeyboard open or minimize it to the system tray. **Start when I sign in to Windows** is optional. The app uses global shortcuts Ctrl + Alt + Shift + 1 through 9. The same combinations on another keyboard also trigger these actions. An exclamation mark indicates a shortcut conflict.
 
-## Primer uporabe
+## Compatibility
 
-Za hiter dostop do priljubljene strani izberi **Odpri spletno stran**, vpiši celoten naslov s https:// in shrani. Sliki prikazujeta vzorčni profil.
-
-![Odprt meni Dejanje z izbrano možnostjo Odpri spletno stran na tretji tipki](docs/website.png)
-
-## Združljivost
-
-- Podprta je glavna plast aktivnega profila modela 0816:246F. Podobne tipkovnice imajo lahko drugačen protokol.
-- Lokalne nastavitve in varnostne kopije so v uporabniški mapi AppData. Na drugem računalniku ponovno nastavi dejanja za Windows.
-- [ASUS Aura SDK](https://www.asus.com/microsite/aurareadydevportal/tutorial_python.html) in LightingService sta potrebna samo za RGB. Preklop vpliva na vse zaznane naprave Aura in ne spreminja BIOS-a. Delovanje je odvisno od krmilnika in še ni potrjeno na ciljni plošči.
-- Izdaja je digitalno nepodpisana. Vmesnik je v slovenščini.
+- Only the main layer of the active profile on model 0816:246F is supported. Similar-looking keypads may use different protocols.
+- App settings and key backups stay in your Windows user profile. Configure Windows actions separately on each PC.
+- [ASUS Aura SDK](https://www.asus.com/microsite/aurareadydevportal/tutorial_python.html) and LightingService are optional. The lighting toggle affects all detected Aura devices and leaves BIOS settings unchanged. Hardware compatibility has not been verified on every controller.
