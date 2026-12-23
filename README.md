@@ -2,7 +2,9 @@
 
 Nastavi šest tipk in kolešček na mini tipkovnici **SIDE-KEYBOARD** neposredno prek USB. Aplikacija za Windows 11 prebere aktivni profil in po vsakem zapisu preveri, kaj je tipkovnica shranila.
 
-[Prijavi težavo](https://github.com/anejsobann/MiniKeyboard/issues) · Program in izvorna koda še nista objavljena.
+**[Prenesi MiniKeyboard.exe za Windows 11](https://github.com/anejsobann/MiniKeyboard/releases/latest/download/MiniKeyboard.exe)** · [Izdaje](https://github.com/anejsobann/MiniKeyboard/releases) · [Prijavi težavo](https://github.com/anejsobann/MiniKeyboard/issues)
+
+Program zaženeš neposredno, brez namestitve. Arhivov Source code ne potrebuješ.
 
 ![Razpored šestih tipk in koleščka z izbranim preklopom ASUS Aura](docs/overview.png)
 
