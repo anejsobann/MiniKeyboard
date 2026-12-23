@@ -8,6 +8,8 @@ Program zaženeš neposredno, brez namestitve. Arhivov Source code ne potrebuje�
 
 ![Razpored šestih tipk in koleščka z izbranim preklopom ASUS Aura](docs/overview.png)
 
+**Novo v [v1.1.0](https://github.com/anejsobann/MiniKeyboard/releases/tag/v1.1.0)** · Dvignjene tipke in osvetljen kolešček prikazujejo izbrani ukaz. V temnem meniju Dejanje ima vsaka možnost svojo ikono, kljukica pa označuje trenutno izbiro.
+
 ## Prvi zagon
 
 1. Priklopi eno tipkovnico z oznako USB **0816:246F**. Zapri druge konfiguratorje.
@@ -32,7 +34,7 @@ Za dejanja v Windows pusti aplikacijo odprto ali jo minimiraj ob uro. Po želji 
 
 Za hiter dostop do priljubljene strani izberi **Odpri spletno stran**, vpiši celoten naslov s https:// in shrani. Sliki prikazujeta vzorčni profil.
 
-![Nastavitev tretje tipke za odpiranje GitHuba](docs/website.png)
+![Odprt meni Dejanje z izbrano možnostjo Odpri spletno stran na tretji tipki](docs/website.png)
 
 ## Združljivost
 
